@@ -6,7 +6,7 @@
 <title>Veterinaria Echesortu · Clínica veterinaria en Rosario | Turnos por WhatsApp</title>
 <meta name="description" content="Veterinaria Echesortu, en 3 de Febrero 3389, Rosario. Consultas, vacunación, cirugía, odontología, ecografía y laboratorio. 4.7★ en Google. Pedí turno por WhatsApp.">
 <link rel="canonical" href="https://www.veterinariaechesortu.com.ar/">
-<meta name="theme-color" content="#2E4636">
+<meta name="theme-color" content="#16332B">
 
 <!-- Open Graph / redes sociales -->
 <meta property="og:type" content="website">
@@ -20,21 +20,25 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#FBF6EC;
-    --cream-2:#F3EADA;
-    --sage:#2E4636;
-    --sage-deep:#1F3327;
-    --sage-soft:#5C7A65;
-    --terra:#D9744A;
-    --terra-soft:#E9A074;
-    --ink:#23201B;
-    --muted:#6B6358;
-    --line:rgba(35,32,27,.12);
-    --radius:22px;
-    --shadow:0 24px 60px -28px rgba(31,51,39,.45);
+    --bone:#F3ECDC;
+    --bone-2:#EAE0CB;
+    --bone-3:#E0D3B8;
+    --pine:#16332B;
+    --pine-deep:#0E231D;
+    --moss:#3E6B53;
+    --moss-soft:#6E9079;
+    --ochre:#D58A2E;
+    --clay:#C45A38;
+    --clay-soft:#E0A07F;
+    --ink:#211D16;
+    --muted:#6A6353;
+    --line:rgba(33,29,22,.14);
+    --radius:20px;
+    --shadow:0 30px 70px -34px rgba(14,35,29,.55);
+    --shadow-sm:0 16px 36px -22px rgba(14,35,29,.5);
     --display:"Fraunces",Georgia,serif;
     --body:"Hanken Grotesk",system-ui,sans-serif;
   }
@@ -42,215 +46,278 @@
   html{scroll-behavior:smooth}
   body{
     font-family:var(--body);
-    background:var(--cream);
+    background:var(--bone);
     color:var(--ink);
-    line-height:1.6;
+    line-height:1.62;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
+    position:relative;
   }
-  h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+  /* grano de papel — saca el look "plano de IA" */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  h1,h2,h3,h4{font-family:var(--display);font-weight:500;line-height:1.02;letter-spacing:-.015em}
+  em{font-style:italic;color:var(--clay)}
   a{color:inherit;text-decoration:none}
   img{max-width:100%;display:block}
-  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .wrap{width:min(1200px,90vw);margin-inline:auto;position:relative;z-index:2}
   .eyebrow{
-    font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
-    font-weight:600;color:var(--terra);display:inline-flex;align-items:center;gap:.6rem;
+    font-family:var(--body);font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;
+    font-weight:700;color:var(--clay);display:inline-flex;align-items:center;gap:.7rem;
   }
-  .eyebrow::before{content:"";width:26px;height:1px;background:var(--terra);display:inline-block}
+  .eyebrow::before{content:"";width:30px;height:1.5px;background:var(--clay);display:inline-block}
   .btn{
-    display:inline-flex;align-items:center;gap:.55rem;font-weight:600;font-size:.98rem;
-    padding:.95rem 1.6rem;border-radius:999px;transition:.25s ease;cursor:pointer;border:0;
+    display:inline-flex;align-items:center;gap:.55rem;font-weight:600;font-size:.97rem;font-family:var(--body);
+    padding:.95rem 1.7rem;border-radius:999px;transition:.28s cubic-bezier(.2,.7,.2,1);cursor:pointer;border:0;
   }
-  .btn-primary{background:var(--terra);color:#fff;box-shadow:0 14px 30px -12px rgba(217,116,74,.7)}
-  .btn-primary:hover{transform:translateY(-2px);background:#c9633c}
-  .btn-ghost{background:transparent;color:var(--sage);border:1.5px solid var(--line)}
-  .btn-ghost:hover{border-color:var(--sage);background:rgba(46,70,54,.05)}
+  .btn-primary{background:var(--clay);color:#fff;box-shadow:0 16px 34px -14px rgba(196,90,56,.8)}
+  .btn-primary:hover{transform:translateY(-2px);background:#ad4d2f;box-shadow:0 20px 40px -14px rgba(196,90,56,.9)}
+  .btn-ghost{background:transparent;color:var(--pine);border:1.5px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--pine);background:rgba(22,51,43,.05)}
+  .btn-pine{background:var(--pine);color:var(--bone)}
+  .btn-pine:hover{transform:translateY(-2px);background:var(--pine-deep)}
+
+  /* topbar */
+  .topbar{background:var(--pine);color:var(--bone);font-size:.78rem;letter-spacing:.04em}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;gap:1rem;flex-wrap:wrap}
+  .topbar span{display:inline-flex;align-items:center;gap:.45rem;opacity:.9}
+  .topbar svg{width:14px;height:14px}
+  .topbar .star{color:var(--ochre)}
 
   /* NAV */
-  header{position:sticky;top:0;z-index:50;background:rgba(251,246,236,.82);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:.3s}
-  header.scrolled{border-color:var(--line);box-shadow:0 8px 30px -22px rgba(31,51,39,.5)}
-  nav{display:flex;align-items:center;justify-content:space-between;padding:1.05rem 0}
-  .logo{display:flex;align-items:center;gap:.6rem;font-family:var(--display);font-size:1.35rem;font-weight:600;color:var(--sage)}
-  .logo .paw{width:34px;height:34px;background:var(--sage);border-radius:50%;display:grid;place-items:center;color:var(--cream);font-size:1rem}
-  .nav-links{display:flex;gap:2rem;align-items:center;font-weight:500;font-size:.97rem}
-  .nav-links a{position:relative;color:var(--ink);opacity:.82;transition:.2s}
-  .nav-links a:hover{opacity:1;color:var(--sage)}
-  .nav-links a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:2px;background:var(--terra);transition:.25s}
+  header{position:sticky;top:0;z-index:50;background:rgba(243,236,220,.85);backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid transparent;transition:.3s}
+  header.scrolled{border-color:var(--line);box-shadow:0 10px 34px -26px rgba(14,35,29,.55)}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:2rem}
+  .logo{display:flex;align-items:center;gap:.55rem;font-family:var(--display);font-size:1.5rem;font-weight:600;color:var(--pine);letter-spacing:-.02em}
+  .logo .paw{width:38px;height:38px;background:var(--pine);border-radius:50%;display:grid;place-items:center;color:var(--bone)}
+  .logo .paw svg{width:21px;height:21px}
+  .logo small{font-family:var(--body);font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700;display:block;margin-top:.1rem}
+  .nav-links{display:flex;gap:1.9rem;align-items:center;font-weight:500;font-size:.95rem}
+  .nav-links a{position:relative;color:var(--ink);opacity:.8;transition:.2s}
+  .nav-links a:hover{opacity:1;color:var(--pine)}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--clay);transition:.25s}
   .nav-links a:hover::after{width:100%}
-  .nav-cta{display:flex;align-items:center;gap:1rem}
+  .nav-cta{display:flex;align-items:center;gap:.9rem}
   .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer}
-  .burger span{width:24px;height:2px;background:var(--sage);transition:.3s}
+  .burger span{width:24px;height:2px;background:var(--pine);transition:.3s}
 
   /* HERO */
-  .hero{position:relative;padding:clamp(3rem,7vw,6rem) 0 clamp(4rem,8vw,7rem)}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
-  .hero h1{font-size:clamp(2.8rem,6vw,4.8rem)}
-  .hero h1 em{font-style:italic;color:var(--terra)}
-  .hero p.lead{font-size:1.18rem;color:var(--muted);max-width:46ch;margin:1.6rem 0 2.2rem}
-  .hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
-  .hero-meta{display:flex;gap:2.4rem;margin-top:2.8rem;flex-wrap:wrap}
-  .hero-meta .num{font-family:var(--display);font-size:2rem;color:var(--sage);font-weight:600}
-  .hero-meta small{display:block;color:var(--muted);font-size:.86rem;letter-spacing:.02em}
-  .hero-visual{position:relative}
-  .hero-card{
-    border-radius:32px;overflow:hidden;background:var(--cream-2);
-    aspect-ratio:4/4.4;box-shadow:var(--shadow);position:relative;
-    display:grid;place-items:center;
-    background-image:radial-gradient(circle at 30% 20%,#e9d9bf 0,transparent 55%),radial-gradient(circle at 80% 90%,#cfe0cb 0,transparent 55%);
-  }
-  .hero-illus{width:clamp(220px,62%,330px);height:auto;filter:drop-shadow(0 18px 28px rgba(31,51,39,.25))}
-  .float-badge{
-    position:absolute;background:#fff;border-radius:18px;padding:.85rem 1.1rem;
-    box-shadow:0 20px 40px -22px rgba(31,51,39,.6);display:flex;align-items:center;gap:.7rem;
-    font-weight:600;font-size:.92rem;
-  }
-  .float-badge .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1.1rem}
-  .fb-1{top:8%;left:-6%;animation:floaty 5s ease-in-out infinite}
-  .fb-1 .dot{background:#e7f0e4}
-  .fb-2{bottom:10%;right:-5%;animation:floaty 6s ease-in-out infinite .8s}
-  .fb-2 .dot{background:#fbe4d4}
-  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .hero{position:relative;padding:clamp(2.5rem,6vw,5.5rem) 0 clamp(3rem,6vw,5rem)}
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .hero h1{font-size:clamp(3rem,7vw,5.8rem);font-weight:500;margin:1.5rem 0 0}
+  .hero p.lead{font-size:1.2rem;color:var(--muted);max-width:44ch;margin:1.8rem 0 2.3rem}
+  .hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+  .hero-trust{display:flex;gap:2rem;margin-top:2.6rem;flex-wrap:wrap;align-items:center}
+  .hero-trust .num{font-family:var(--display);font-size:1.9rem;color:var(--pine);font-weight:600;line-height:1}
+  .hero-trust small{display:block;color:var(--muted);font-size:.82rem;letter-spacing:.02em;margin-top:.25rem}
+  .hero-trust .sep{width:1px;height:38px;background:var(--line)}
 
-  /* MARQUEE strip */
-  .strip{background:var(--sage);color:var(--cream);padding:1.1rem 0;overflow:hidden;white-space:nowrap}
-  .strip-track{display:inline-flex;gap:3rem;animation:scroll 26s linear infinite;font-family:var(--display);font-size:1.15rem;font-style:italic}
-  .strip-track span{opacity:.9}
-  .strip-track .star{color:var(--terra-soft);font-style:normal}
+  /* composición de fotos del hero */
+  .hero-visual{position:relative;padding:1.5rem 1rem}
+  .hero-frame{
+    position:relative;border-radius:230px 230px 24px 24px;overflow:hidden;
+    aspect-ratio:3/3.7;box-shadow:var(--shadow);background:var(--bone-2);
+    border:8px solid #fff;
+  }
+  .hero-frame img{width:100%;height:100%;object-fit:cover}
+  .hero-blob{position:absolute;inset:auto -4% -6% auto;width:62%;height:62%;background:var(--ochre);border-radius:50% 50% 48% 52%/55% 50% 50% 45%;z-index:-1;opacity:.9}
+  .hero-blob.two{inset:-4% auto auto -6%;width:46%;height:46%;background:var(--moss);opacity:.4}
+  .hero-card{
+    position:absolute;bottom:6%;left:-7%;width:46%;background:#fff;padding:7px;border-radius:14px;
+    box-shadow:var(--shadow-sm);transform:rotate(-5deg);transition:.4s;
+  }
+  .hero-card img{border-radius:9px;aspect-ratio:4/3;object-fit:cover}
+  .hero-card:hover{transform:rotate(-2deg) translateY(-4px)}
+  .hero-chip{
+    position:absolute;top:7%;right:-5%;background:var(--bone);border:1px solid var(--line);
+    border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:.6rem;
+    font-weight:600;font-size:.86rem;animation:floaty 5s ease-in-out infinite;
+  }
+  .hero-chip .g{width:34px;height:34px;border-radius:9px;background:var(--pine);color:var(--ochre);display:grid;place-items:center}
+  .hero-chip .g svg{width:18px;height:18px}
+  .hero-chip b{font-family:var(--display);font-size:1.05rem;color:var(--pine)}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+  /* MARQUEE */
+  .strip{background:var(--pine);color:var(--bone);padding:1.15rem 0;overflow:hidden;white-space:nowrap;position:relative;z-index:2}
+  .strip-track{display:inline-flex;gap:2.6rem;animation:scroll 30s linear infinite;font-family:var(--display);font-size:1.2rem;font-style:italic;font-weight:400}
+  .strip-track span{opacity:.92}
+  .strip-track .star{color:var(--ochre);font-style:normal}
   @keyframes scroll{to{transform:translateX(-50%)}}
 
   /* SECTION shared */
-  section.block{padding:clamp(4rem,8vw,7rem) 0}
-  .head{max-width:640px;margin-bottom:3rem}
-  .head h2{font-size:clamp(2rem,4.5vw,3.1rem);margin:1rem 0 .6rem}
-  .head p{color:var(--muted);font-size:1.08rem}
+  section.block{padding:clamp(4rem,8vw,7rem) 0;position:relative;z-index:2}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;margin-bottom:3.2rem;flex-wrap:wrap}
+  .sec-head .idx{font-family:var(--display);font-size:.95rem;color:var(--clay);font-weight:600;letter-spacing:.05em}
+  .sec-head h2{font-size:clamp(2.1rem,4.8vw,3.4rem);margin:.7rem 0 0;max-width:18ch}
+  .sec-head p{color:var(--muted);font-size:1.06rem;max-width:40ch}
 
-  /* SERVICES */
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
-  .svc{
-    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.8rem;
-    transition:.3s ease;position:relative;overflow:hidden;
+  /* SERVICIOS — lista editorial */
+  .svc-list{border-top:1px solid var(--line)}
+  .svc-row{
+    display:grid;grid-template-columns:auto 1fr auto;gap:1.5rem;align-items:center;
+    padding:1.7rem .4rem;border-bottom:1px solid var(--line);transition:.3s;position:relative;
   }
-  .svc::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:var(--terra);transform:scaleX(0);transform-origin:left;transition:.3s}
-  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
-  .svc:hover::after{transform:scaleX(1)}
-  .svc .ic{width:58px;height:58px;border-radius:16px;background:var(--cream-2);display:grid;place-items:center;margin-bottom:1.3rem;color:var(--sage)}
-  .svc .ic svg{width:28px;height:28px}
-  .svc:hover .ic{background:var(--sage);color:var(--cream)}
-  .logo .paw svg{width:19px;height:19px}
-  .float-badge .dot svg{width:18px;height:18px}
-  .info-list .ic svg{width:21px;height:21px}
-  .cta-note{margin-top:1rem;font-size:.9rem;color:var(--muted);display:flex;align-items:center;gap:.5rem}
-  .cta-note svg{width:16px;height:16px;color:var(--sage-soft);flex:none}
-  .svc h3{font-size:1.3rem;margin-bottom:.5rem;color:var(--sage)}
-  .svc p{color:var(--muted);font-size:.96rem}
+  .svc-row::before{content:"";position:absolute;inset:0;background:var(--pine);transform:scaleY(0);transform-origin:bottom;transition:.35s cubic-bezier(.2,.7,.2,1);z-index:-1;border-radius:12px}
+  .svc-row:hover{padding-inline:1.6rem;color:var(--bone)}
+  .svc-row:hover::before{transform:scaleY(1)}
+  .svc-row:hover .svc-no{color:var(--ochre)}
+  .svc-row:hover .svc-desc,.svc-row:hover .svc-ic{color:var(--bone)}
+  .svc-row:hover h3{color:#fff}
+  .svc-no{font-family:var(--display);font-size:1.15rem;color:var(--moss-soft);font-weight:600;min-width:2.4rem}
+  .svc-main{display:flex;align-items:center;gap:1.3rem}
+  .svc-ic{width:50px;height:50px;flex:none;border-radius:13px;background:var(--bone-2);display:grid;place-items:center;color:var(--pine);transition:.3s}
+  .svc-row:hover .svc-ic{background:rgba(243,236,220,.16);color:var(--bone)}
+  .svc-ic svg{width:25px;height:25px}
+  .svc-row h3{font-size:1.5rem;font-weight:500;color:var(--pine);transition:.3s}
+  .svc-desc{color:var(--muted);font-size:.97rem;max-width:42ch;transition:.3s}
+  .svc-arrow{color:var(--clay);opacity:0;transform:translateX(-8px);transition:.3s}
+  .svc-row:hover .svc-arrow{opacity:1;transform:none;color:var(--ochre)}
+  .svc-arrow svg{width:26px;height:26px}
+
+  /* SOBRE / por qué */
+  .about{background:var(--bone-2)}
+  .split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .about-photo{position:relative}
+  .about-photo .ph{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:8px solid #fff;aspect-ratio:4/3.1}
+  .about-photo .ph img{width:100%;height:100%;object-fit:cover}
+  .about-photo .quote{
+    position:absolute;bottom:-2rem;right:-1rem;max-width:62%;background:var(--pine);color:var(--bone);
+    padding:1.4rem 1.6rem;border-radius:18px;box-shadow:var(--shadow-sm);font-family:var(--display);
+    font-style:italic;font-size:1.08rem;line-height:1.35;
+  }
+  .about-photo .quote cite{display:block;font-family:var(--body);font-style:normal;font-size:.8rem;letter-spacing:.04em;color:var(--ochre);margin-top:.6rem;font-weight:600}
+  .why-list{list-style:none;margin-top:2rem;display:grid;gap:1.4rem}
+  .why-list li{display:flex;gap:1.1rem;align-items:flex-start}
+  .why-list .chk{flex:none;width:34px;height:34px;border-radius:11px;background:var(--clay);color:#fff;display:grid;place-items:center}
+  .why-list .chk svg{width:18px;height:18px}
+  .why-list strong{display:block;color:var(--pine);font-size:1.1rem;font-family:var(--display);font-weight:600}
+  .why-list span.txt{color:var(--muted);font-size:.96rem}
+
+  /* BANDA emocional con foto */
+  .band{position:relative;min-height:46vh;display:grid;place-items:center;text-align:center;overflow:hidden;z-index:2}
+  .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+  .band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,35,29,.35),rgba(14,35,29,.72))}
+  .band-in{position:relative;z-index:3;color:var(--bone);padding:5rem 1rem;width:min(760px,90vw)}
+  .band-in h2{font-size:clamp(2rem,5vw,3.4rem);color:#fff;font-weight:500}
+  .band-in p{margin-top:1rem;font-size:1.12rem;color:rgba(243,236,220,.88)}
+
+  /* PASOS */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;counter-reset:s}
+  .step{padding:2.1rem 1.9rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);position:relative;transition:.3s}
+  .step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-size:2.6rem;color:var(--clay);font-weight:600;display:block;margin-bottom:.6rem;line-height:1}
+  .step h3{font-size:1.3rem;color:var(--pine);margin-bottom:.45rem;font-weight:600}
+  .step p{color:var(--muted);font-size:.97rem}
+
+  /* OPINIONES */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .testi{background:var(--bone-2);border-radius:var(--radius);padding:2.1rem;border:1px solid var(--line);display:flex;flex-direction:column}
+  .testi .mark{font-family:var(--display);font-size:3.4rem;line-height:.6;color:var(--ochre);height:1.4rem}
+  .testi blockquote{font-family:var(--display);font-size:1.18rem;font-weight:400;color:var(--ink);margin:1rem 0 1.5rem;flex:1;line-height:1.4}
+  .testi .stars{color:var(--ochre);letter-spacing:.18em;margin-bottom:.9rem;font-size:.9rem}
+  .testi .who{display:flex;align-items:center;gap:.8rem}
+  .testi .av{width:46px;height:46px;border-radius:50%;background:var(--pine);color:var(--bone);display:grid;place-items:center;font-weight:700;font-family:var(--display)}
+  .testi .who small{color:var(--muted);display:block;font-size:.82rem}
+  .testi .who strong{font-size:.95rem;color:var(--pine)}
 
   /* TIENDA */
-  .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.2rem}
-  .chip{padding:.55rem 1.15rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:600;font-size:.9rem;cursor:pointer;color:var(--muted);transition:.2s;font-family:var(--body)}
-  .chip:hover{border-color:var(--sage);color:var(--sage)}
-  .chip.active{background:var(--sage);color:var(--cream);border-color:var(--sage)}
+  .shop{background:var(--bone-2)}
+  .filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:2.4rem}
+  .chip{padding:.55rem 1.2rem;border-radius:999px;border:1.5px solid var(--line);background:transparent;font-weight:600;font-size:.88rem;cursor:pointer;color:var(--muted);transition:.2s;font-family:var(--body)}
+  .chip:hover{border-color:var(--pine);color:var(--pine)}
+  .chip.active{background:var(--pine);color:var(--bone);border-color:var(--pine)}
   .shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
-  .prod{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.3s ease}
+  .prod{background:var(--bone);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.3s ease}
   .prod:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:transparent}
-  .prod-img{aspect-ratio:4/3;display:grid;place-items:center;background:linear-gradient(150deg,var(--g1),var(--g2));color:#fff;position:relative}
-  .prod-img::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 15%,rgba(255,255,255,.18),transparent 55%)}
-  .prod-img svg{width:44px;height:44px;opacity:.95;position:relative}
-  .prod-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;background:linear-gradient(150deg,var(--g1),var(--g2))}
-  .prod-price{font-family:var(--display);font-size:1.25rem;font-weight:600;color:var(--ink)}
-  .prod-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
-  .prod-cat{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--terra)}
-  .prod h3{font-size:1.04rem;color:var(--sage);line-height:1.18;flex:1;font-weight:500}
-  .prod-btn{margin-top:.7rem;border:0;background:var(--cream-2);color:var(--sage);font-weight:600;font-size:.84rem;padding:.7rem;border-radius:12px;cursor:pointer;font-family:var(--body);display:flex;align-items:center;justify-content:center;gap:.45rem;transition:.2s}
-  .prod-btn:hover{background:var(--sage);color:var(--cream)}
+  .prod-img{aspect-ratio:1/1;display:grid;place-items:center;background:#fff;color:var(--moss-soft);position:relative;overflow:hidden}
+  .prod-img svg{width:46px;height:46px;opacity:.85}
+  .prod-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14%;z-index:2;background:#fff}
+  .prod-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .prod-cat{font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--clay)}
+  .prod h3{font-size:1rem;color:var(--pine);line-height:1.22;flex:1;font-weight:600;font-family:var(--body)}
+  .prod-price{font-family:var(--display);font-size:1.3rem;font-weight:600;color:var(--ink)}
+  .prod-price small{font-size:.7rem;color:var(--muted);font-weight:500;letter-spacing:.04em;display:block;font-family:var(--body)}
+  .prod-btn{margin-top:.7rem;border:0;background:var(--bone-2);color:var(--pine);font-weight:600;font-size:.83rem;padding:.72rem;border-radius:11px;cursor:pointer;font-family:var(--body);display:flex;align-items:center;justify-content:center;gap:.45rem;transition:.2s}
+  .prod-btn:hover{background:#25D366;color:#fff}
   .prod-btn svg{width:15px;height:15px}
+  .shop-note{margin-top:2rem;font-size:.9rem;color:var(--muted);display:flex;align-items:center;gap:.5rem}
+  .shop-note svg{width:16px;height:16px;color:var(--moss);flex:none}
 
-  /* WHY / split */
-  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
-  .why-visual{
-    border-radius:var(--radius);aspect-ratio:1/1;box-shadow:var(--shadow);
-    background:linear-gradient(150deg,var(--sage),var(--sage-deep));
-    display:grid;place-items:center;color:var(--cream);position:relative;overflow:hidden;
-  }
-  .why-visual .big{width:46%;height:auto;opacity:.95}
-  .why-visual .big path,.why-visual .big circle{fill:var(--cream)}
-  .why-visual::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 20% 80%,rgba(217,116,74,.4) 0,transparent 45%)}
-  .why-list{list-style:none;margin-top:1.8rem;display:grid;gap:1.3rem}
-  .why-list li{display:flex;gap:1rem;align-items:flex-start}
-  .why-list .chk{flex:none;width:30px;height:30px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700}
-  .why-list strong{display:block;color:var(--sage);font-size:1.05rem}
-  .why-list span.txt{color:var(--muted);font-size:.95rem}
-
-  /* STEPS */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;counter-reset:s}
-  .step{padding:2rem;border-radius:var(--radius);background:var(--cream-2);position:relative}
-  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-size:2.4rem;color:var(--terra);font-weight:600;display:block;margin-bottom:.7rem}
-  .step h3{font-size:1.2rem;color:var(--sage);margin-bottom:.4rem}
-  .step p{color:var(--muted);font-size:.95rem}
-
-  /* TESTIMONIALS */
-  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
-  .testi{background:#fff;border-radius:var(--radius);padding:2rem;border:1px solid var(--line)}
-  .testi .stars{color:var(--terra);letter-spacing:.15em;margin-bottom:1rem}
-  .testi blockquote{font-family:var(--display);font-size:1.1rem;font-style:italic;color:var(--ink);margin-bottom:1.4rem}
-  .testi .who{display:flex;align-items:center;gap:.8rem}
-  .testi .av{width:44px;height:44px;border-radius:50%;background:var(--sage);color:var(--cream);display:grid;place-items:center;font-weight:700}
-  .testi .who small{color:var(--muted);display:block}
-
-  /* CTA / CONTACT */
-  .contact{background:var(--sage-deep);color:var(--cream);border-radius:34px;padding:clamp(2.5rem,5vw,4.5rem);position:relative;overflow:hidden}
-  .contact::before{content:"";position:absolute;top:-40%;right:-10%;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(217,116,74,.45),transparent 70%)}
-  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;position:relative;z-index:1}
-  .contact h2{color:var(--cream);font-size:clamp(2rem,4.5vw,3rem)}
-  .contact p.sub{color:rgba(251,246,236,.78);margin:1rem 0 2rem;font-size:1.05rem}
-  .info-list{display:grid;gap:1.1rem}
-  .info-list div{display:flex;gap:.9rem;align-items:flex-start}
-  .info-list .ic{font-size:1.3rem;flex:none}
-  .info-list strong{display:block;font-size:1.02rem}
-  .info-list span{color:rgba(251,246,236,.72);font-size:.94rem}
-  .map{width:100%;height:200px;border:0;border-radius:var(--radius);margin-top:1.6rem;filter:grayscale(.2) contrast(.95)}
-  form{display:grid;gap:.9rem;background:rgba(251,246,236,.07);padding:1.8rem;border-radius:var(--radius);border:1px solid rgba(251,246,236,.14)}
-  form label{font-size:.85rem;font-weight:600;letter-spacing:.02em}
+  /* CONTACTO */
+  .contact-sec{background:var(--pine);color:var(--bone);position:relative;overflow:hidden}
+  .contact-sec::before{content:"";position:absolute;top:-30%;right:-8%;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(213,138,46,.4),transparent 68%)}
+  .contact-sec::after{content:"";position:absolute;bottom:-25%;left:-10%;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(62,107,83,.55),transparent 68%)}
+  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:start;position:relative;z-index:2}
+  .contact-sec .eyebrow{color:var(--ochre)}
+  .contact-sec .eyebrow::before{background:var(--ochre)}
+  .contact-sec h2{color:#fff;font-size:clamp(2.1rem,4.8vw,3.3rem);margin:1rem 0}
+  .contact-sec p.sub{color:rgba(243,236,220,.8);margin-bottom:2.2rem;font-size:1.06rem;max-width:42ch}
+  .info-list{display:grid;gap:1.2rem;margin-bottom:1.6rem}
+  .info-list div.it{display:flex;gap:1rem;align-items:flex-start}
+  .info-list .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(243,236,220,.1);display:grid;place-items:center;color:var(--ochre)}
+  .info-list .ic svg{width:21px;height:21px}
+  .info-list strong{display:block;font-size:1.02rem;font-family:var(--display);font-weight:600}
+  .info-list span{color:rgba(243,236,220,.74);font-size:.93rem}
+  .info-list a.it:hover .ic{background:var(--ochre);color:var(--pine)}
+  .map{width:100%;height:210px;border:0;border-radius:var(--radius);filter:grayscale(.25) contrast(.95);box-shadow:var(--shadow-sm)}
+  form{display:grid;gap:.85rem;background:rgba(243,236,220,.07);padding:2rem;border-radius:var(--radius);border:1px solid rgba(243,236,220,.16);backdrop-filter:blur(4px)}
+  form .f-title{font-family:var(--display);font-size:1.4rem;color:#fff;margin-bottom:.4rem}
+  form label{font-size:.82rem;font-weight:600;letter-spacing:.02em;color:rgba(243,236,220,.85)}
   form input,form select,form textarea{
-    width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid rgba(251,246,236,.22);
-    background:rgba(251,246,236,.06);color:var(--cream);font-family:var(--body);font-size:.96rem;
+    width:100%;padding:.82rem 1rem;border-radius:12px;border:1px solid rgba(243,236,220,.24);
+    background:rgba(243,236,220,.06);color:var(--bone);font-family:var(--body);font-size:.96rem;margin-top:.3rem;
   }
-  form input::placeholder,form textarea::placeholder{color:rgba(251,246,236,.45)}
-  form input:focus,form select:focus,form textarea:focus{outline:0;border-color:var(--terra)}
-  form .btn-primary{width:100%;justify-content:center;margin-top:.4rem}
+  form select option{color:#211D16}
+  form input::placeholder,form textarea::placeholder{color:rgba(243,236,220,.42)}
+  form input:focus,form select:focus,form textarea:focus{outline:0;border-color:var(--ochre);background:rgba(243,236,220,.1)}
+  form .btn-primary{width:100%;justify-content:center;margin-top:.5rem}
 
   /* FOOTER */
-  footer{padding:3.5rem 0 2rem}
-  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2.5rem;border-bottom:1px solid var(--line)}
-  .foot-grid h4{font-family:var(--display);color:var(--sage);font-size:1.1rem;margin-bottom:1rem}
-  .foot-grid p,.foot-grid a{color:var(--muted);font-size:.93rem;display:block;margin-bottom:.5rem;transition:.2s}
-  .foot-grid a:hover{color:var(--terra)}
-  .foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:1.6rem;color:var(--muted);font-size:.86rem;flex-wrap:wrap;gap:1rem}
+  footer{background:var(--pine-deep);color:var(--bone);padding:clamp(3rem,6vw,5rem) 0 2rem;position:relative;z-index:2}
+  .foot-top{font-family:var(--display);font-size:clamp(2.4rem,7vw,5rem);font-weight:500;line-height:1;padding-bottom:2.5rem;border-bottom:1px solid rgba(243,236,220,.16);margin-bottom:2.5rem}
+  .foot-top em{color:var(--ochre)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2.5rem}
+  .foot-grid h4{font-family:var(--body);text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;color:var(--ochre);margin-bottom:1.1rem;font-weight:700}
+  .foot-grid p,.foot-grid a{color:rgba(243,236,220,.72);font-size:.93rem;display:block;margin-bottom:.55rem;transition:.2s}
+  .foot-grid a:hover{color:var(--ochre)}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:1.8rem;border-top:1px solid rgba(243,236,220,.12);color:rgba(243,236,220,.6);font-size:.84rem;flex-wrap:wrap;gap:1rem}
 
   /* WhatsApp float */
-  .wa-float{position:fixed;bottom:24px;right:24px;z-index:60;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;box-shadow:0 14px 30px -8px rgba(37,211,102,.6);transition:.25s;animation:pulse 2.6s infinite}
+  .wa-float{position:fixed;bottom:24px;right:24px;z-index:60;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.6);transition:.25s;animation:pulse 2.6s infinite}
+  .wa-float svg{width:30px;height:30px}
   .wa-float:hover{transform:scale(1.08)}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 
   /* reveal */
-  .reveal{opacity:0;transform:translateY(28px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+  .reveal{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
 
   @media(max-width:1024px){.shop-grid{grid-template-columns:repeat(3,1fr)}}
-  @media(max-width:760px){.shop-grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:440px){.shop-grid{grid-template-columns:1fr}}
   @media(max-width:900px){
     .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
-    .services-grid,.steps,.testi-grid{grid-template-columns:1fr 1fr}
+    .hero-visual{order:-1;max-width:440px;margin-inline:auto}
+    .testi-grid,.steps{grid-template-columns:1fr}
     .foot-grid{grid-template-columns:1fr 1fr}
-    .hero-visual{order:-1;max-width:420px;margin-inline:auto}
     .nav-links{display:none}
     .burger{display:flex}
-    .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--cream);padding:1.5rem 6vw;gap:1.2rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+    .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bone);padding:1.5rem 6vw;gap:1.2rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+    .about-photo .quote{position:static;max-width:100%;margin-top:1rem}
+    .svc-row{grid-template-columns:auto 1fr;gap:1rem}
+    .svc-desc{display:none}
   }
-  @media(max-width:560px){
-    .services-grid,.steps,.testi-grid,.foot-grid{grid-template-columns:1fr}
-    .hero-meta{gap:1.6rem}
+  @media(max-width:600px){
+    .shop-grid{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-trust{gap:1.4rem}
+    .hero-trust .sep{display:none}
     .nav-cta .btn-ghost{display:none}
+    .svc-main{gap:.9rem}
+    .svc-row h3{font-size:1.2rem}
+    .topbar .wrap{justify-content:center}
+    .topbar .loc{display:none}
   }
 </style>
 
@@ -286,16 +353,24 @@
 </head>
 <body>
 
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="star"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.3 6.2 21l1.6-6.6L2.6 9.9l6.8-.6L12 3l2.6 6.3 6.8.6-5.2 4.5L17.8 21z"/></svg> 4.7★ · +180 reseñas en Google</span>
+    <span class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg> 3 de Febrero 3389 · Barrio Echesortu, Rosario</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Lun–Vie 9:30–12:30 · 16:30–19:30 · Sáb 9:30–13</span>
+  </div>
+</div>
+
 <!-- NAV -->
 <header id="hdr">
   <div class="wrap">
     <nav>
-      <a class="logo" href="#inicio"><span class="paw"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="9" r="1.9"/><circle cx="15.5" cy="9" r="1.9"/><circle cx="5" cy="13" r="1.6"/><circle cx="19" cy="13" r="1.6"/><path d="M12 13.2c-2.7 0-4.6 1.9-4.6 3.9 0 1.5 1.3 2.1 2.6 1.6 1.3-.5 2.7-.5 4 0 1.3.5 2.6-.1 2.6-1.6 0-2-1.9-3.9-4.6-3.9Z"/></svg></span> Echesortu</a>
+      <a class="logo" href="#inicio"><span class="paw"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="9" r="1.9"/><circle cx="15.5" cy="9" r="1.9"/><circle cx="5" cy="13" r="1.6"/><circle cx="19" cy="13" r="1.6"/><path d="M12 13.2c-2.7 0-4.6 1.9-4.6 3.9 0 1.5 1.3 2.1 2.6 1.6 1.3-.5 2.7-.5 4 0 1.3.5 2.6-.1 2.6-1.6 0-2-1.9-3.9-4.6-3.9Z"/></svg></span><span>Echesortu<small>Veterinaria · Rosario</small></span></a>
       <div class="nav-links" id="menu">
         <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
         <a href="#tienda">Tienda</a>
-        <a href="#porque">Por qué nosotros</a>
-        <a href="#turnos">Turnos</a>
         <a href="#opiniones">Opiniones</a>
         <a href="#contacto">Contacto</a>
       </div>
@@ -313,42 +388,35 @@
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-text reveal">
-        <span class="eyebrow">Clínica veterinaria · Barrio Echesortu, Rosario</span>
-        <h1>El cuidado que tu mascota <em>merece</em>, cerca de casa.</h1>
-        <p class="lead">Consultas, vacunación, cirugía, odontología, ecografía y laboratorio en un solo lugar. El equipo del Dr. Damián, con la confianza de cientos de familias del barrio.</p>
+        <span class="eyebrow">Clínica veterinaria de barrio · Echesortu</span>
+        <h1>El cuidado que merece, <em>con corazón</em> de barrio.</h1>
+        <p class="lead">Consultas, vacunas, cirugía, odontología, ecografía y laboratorio en un solo lugar. El equipo del Dr. Damián cuida a tu mascota como parte de la familia — y te explica cada paso.</p>
         <div class="hero-cta">
-          <a href="#turnos" class="btn btn-primary">Pedir turno por WhatsApp →</a>
+          <a href="#turnos" class="btn btn-primary">Pedir turno por WhatsApp
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M.5 23.5l1.6-6A11.5 11.5 0 1 1 12 23.5a11.4 11.4 0 0 1-5.6-1.5L.5 23.5Zm6.2-3.7.4.2a9.6 9.6 0 1 0-3.3-3.3l.2.4-1 3.6 3.7-.9Z"/></svg>
+          </a>
           <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
         </div>
-        <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.4 8.4 0 0 1-3.7-.9L3 20.5l1.5-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg> Te respondemos por WhatsApp en minutos · sin esperas telefónicas</p>
-        <div class="hero-meta">
-          <div><span class="num">4.7★</span><small>en reseñas<br>de Google</small></div>
-          <div><span class="num">+180</span><small>opiniones<br>de clientes</small></div>
+        <div class="hero-trust">
+          <div><span class="num">15+</span><small>años cuidando<br>al barrio</small></div>
+          <div class="sep"></div>
+          <div><span class="num">4.7★</span><small>+180 reseñas<br>en Google</small></div>
+          <div class="sep"></div>
           <div><span class="num">Lun–Sáb</span><small>atención<br>con turno</small></div>
         </div>
       </div>
       <div class="hero-visual reveal">
+        <div class="hero-blob"></div>
+        <div class="hero-blob two"></div>
+        <div class="hero-frame">
+          <img src="img/foto/dog1.jpg" alt="Perro feliz cuidado en Veterinaria Echesortu" loading="eager">
+        </div>
         <div class="hero-card">
-          <svg class="hero-illus" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustración de un perro" role="img">
-            <ellipse cx="64" cy="86" rx="33" ry="56" fill="#3A5A45" transform="rotate(-16 64 86)"/>
-            <ellipse cx="176" cy="86" rx="33" ry="56" fill="#3A5A45" transform="rotate(16 176 86)"/>
-            <ellipse cx="68" cy="92" rx="15" ry="32" fill="#E9A074" transform="rotate(-16 68 92)"/>
-            <ellipse cx="172" cy="92" rx="15" ry="32" fill="#E9A074" transform="rotate(16 172 92)"/>
-            <circle cx="120" cy="120" r="74" fill="#FBF6EC"/>
-            <circle cx="86" cy="142" r="13" fill="#F6C9AE"/>
-            <circle cx="154" cy="142" r="13" fill="#F6C9AE"/>
-            <circle cx="97" cy="114" r="8.5" fill="#23201B"/>
-            <circle cx="143" cy="114" r="8.5" fill="#23201B"/>
-            <circle cx="100" cy="111" r="2.8" fill="#fff"/>
-            <circle cx="146" cy="111" r="2.8" fill="#fff"/>
-            <ellipse cx="120" cy="150" rx="30" ry="23" fill="#fff"/>
-            <ellipse cx="120" cy="132" rx="11" ry="8" fill="#23201B"/>
-            <path d="M120 140v8" stroke="#23201B" stroke-width="3" stroke-linecap="round"/>
-            <path d="M120 148c-7 0-9 6-15 5M120 148c7 0 9 6 15 5" fill="none" stroke="#23201B" stroke-width="3" stroke-linecap="round"/>
-            <path d="M114 153q6 11 12 0Z" fill="#D9744A"/>
-          </svg>
-          <div class="float-badge fb-1"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--sage)" aria-hidden="true"><path d="m18 2 4 4"/><path d="M19 9 8.7 19.3a2.3 2.3 0 0 1-1.6.7H4v-3.1a2.3 2.3 0 0 1 .7-1.6L15 5"/><path d="m9 11 2 2"/><path d="m13 7 2 2"/></svg></span> Vacunas al día</div>
-          <div class="float-badge fb-2"><span class="dot"><svg viewBox="0 0 24 24" fill="currentColor" style="color:var(--terra)" aria-hidden="true"><path d="M12 17.3 6.2 21l1.6-6.6L2.6 9.9l6.8-.6L12 3l2.6 6.3 6.8.6-5.2 4.5L17.8 21z"/></svg></span> 4.7★ en Google</div>
+          <img src="img/foto/dog3.jpg" alt="Mascota en control veterinario">
+        </div>
+        <div class="hero-chip">
+          <span class="g"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.3 6.2 21l1.6-6.6L2.6 9.9l6.8-.6L12 3l2.6 6.3 6.8.6-5.2 4.5L17.8 21z"/></svg></span>
+          <div><b>4.7 / 5</b><br><span style="font-size:.72rem;color:var(--muted)">en Google Maps</span></div>
         </div>
       </div>
     </div>
@@ -356,7 +424,7 @@
 </section>
 
 <!-- STRIP -->
-<div class="strip">
+<div class="strip" aria-hidden="true">
   <div class="strip-track">
     <span>Consultas clínicas</span><span class="star">✦</span>
     <span>Vacunación y desparasitación</span><span class="star">✦</span>
@@ -364,7 +432,6 @@
     <span>Odontología</span><span class="star">✦</span>
     <span>Ecografía y radiografía</span><span class="star">✦</span>
     <span>Análisis de laboratorio</span><span class="star">✦</span>
-    <!-- duplicado para loop infinito -->
     <span>Consultas clínicas</span><span class="star">✦</span>
     <span>Vacunación y desparasitación</span><span class="star">✦</span>
     <span>Cirugía y castración</span><span class="star">✦</span>
@@ -377,48 +444,107 @@
 <!-- SERVICIOS -->
 <section class="block" id="servicios">
   <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Lo que hacemos</span>
-      <h2>Todo lo que tu compañero necesita</h2>
-      <p>Desde el control de rutina hasta la cirugía y el diagnóstico por imágenes. Un equipo, un lugar, todas las soluciones.</p>
+    <div class="sec-head reveal">
+      <div>
+        <span class="idx">01 — Servicios</span>
+        <h2>Todo lo que tu compañero necesita</h2>
+      </div>
+      <p>Del control de rutina a la cirugía y el diagnóstico por imágenes. Un equipo, un lugar, todas las soluciones.</p>
     </div>
-    <div class="services-grid">
-      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v6a4 4 0 0 0 8 0V3"/><path d="M4 3H2.6M12 3h1.4"/><path d="M8 17v.5a4 4 0 0 0 8 0V15"/><circle cx="18.5" cy="13" r="2"/></svg></div><h3>Consulta clínica</h3><p>Diagnóstico y seguimiento con veterinarios que se toman el tiempo de explicarte todo.</p></div>
-      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4"/><path d="m17.5 6.5 0 0"/><path d="M19 9 8.7 19.3a2.3 2.3 0 0 1-1.6.7H4v-3.1a2.3 2.3 0 0 1 .7-1.6L15 5"/><path d="m9 11 2 2"/><path d="m13 7 2 2"/><path d="m2 22 3-3"/></svg></div><h3>Vacunación y desparasitación</h3><p>Planes de vacunas y desparasitación interna y externa al día, para que no se te pase ninguna.</p></div>
-      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 9.5 15.5"/><path d="M14 4h7v7"/><path d="M9.5 15.5 3.5 21.5l1.2-4.8 4.8-1.2Z"/></svg></div><h3>Cirugía y castración</h3><p>Quirófano equipado para castraciones y cirugías de baja y media complejidad, con monitoreo.</p></div>
-      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5c-2-1.9-5-2.1-6.6-.5C3.6 6.9 4 10 5 14c.6 2.4 1 5 2.4 5 1.2 0 1.3-2 1.8-3.4.3-.9.7-1.4 1.8-1.4s1.5.5 1.8 1.4c.5 1.4.6 3.4 1.8 3.4 1.4 0 1.8-2.6 2.4-5 1-4 1.4-7.1-.4-9-1.6-1.6-4.6-1.4-6.6.5Z"/></svg></div><h3>Odontología</h3><p>Limpieza dental, extracciones y prevención. Una boca sana cuida la salud de todo el cuerpo.</p></div>
-      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18h7"/><path d="M3 22h18"/><path d="M14 22a7 7 0 0 0 0-14"/><path d="M9 14h1.5"/><path d="M8.5 14a2 2 0 0 1-2-2V6.5h4V12a2 2 0 0 1-2 2Z"/><path d="m12 5.5-3.5-3-3 3"/></svg></div><h3>Laboratorio</h3><p>Análisis de sangre, orina y materia fecal para llegar al diagnóstico correcto, rápido.</p></div>
-      <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M6.5 12c1.4-3 2.7-3 4.5 0s3.1 3 4.5 0"/><path d="M9 21h6M12 17v4"/></svg></div><h3>Diagnóstico por imágenes</h3><p>Ecografía y radiografía en el lugar para ver lo que no se ve a simple vista.</p></div>
+    <div class="svc-list reveal">
+      <div class="svc-row">
+        <span class="svc-no">01</span>
+        <div class="svc-main">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v6a4 4 0 0 0 8 0V3"/><path d="M4 3H2.6M12 3h1.4"/><path d="M8 17v.5a4 4 0 0 0 8 0V15"/><circle cx="18.5" cy="13" r="2"/></svg></span>
+          <div><h3>Consulta clínica</h3><span class="svc-desc">Diagnóstico y seguimiento con veterinarios que se toman el tiempo de explicarte todo.</span></div>
+        </div>
+        <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no">02</span>
+        <div class="svc-main">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"/><path d="M19 9 8.7 19.3a2.3 2.3 0 0 1-1.6.7H4v-3.1a2.3 2.3 0 0 1 .7-1.6L15 5"/><path d="m9 11 2 2"/><path d="m13 7 2 2"/></svg></span>
+          <div><h3>Vacunación y desparasitación</h3><span class="svc-desc">Planes al día, internos y externos, para que no se te pase ninguna fecha.</span></div>
+        </div>
+        <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no">03</span>
+        <div class="svc-main">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 9.5 15.5"/><path d="M14 4h7v7"/><path d="M9.5 15.5 3.5 21.5l1.2-4.8 4.8-1.2Z"/></svg></span>
+          <div><h3>Cirugía y castración</h3><span class="svc-desc">Quirófano equipado para castraciones y cirugías de baja y media complejidad, con monitoreo.</span></div>
+        </div>
+        <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no">04</span>
+        <div class="svc-main">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5c-2-1.9-5-2.1-6.6-.5C3.6 6.9 4 10 5 14c.6 2.4 1 5 2.4 5 1.2 0 1.3-2 1.8-3.4.3-.9.7-1.4 1.8-1.4s1.5.5 1.8 1.4c.5 1.4.6 3.4 1.8 3.4 1.4 0 1.8-2.6 2.4-5 1-4 1.4-7.1-.4-9-1.6-1.6-4.6-1.4-6.6.5Z"/></svg></span>
+          <div><h3>Odontología</h3><span class="svc-desc">Limpieza, extracciones y prevención. Una boca sana cuida la salud de todo el cuerpo.</span></div>
+        </div>
+        <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no">05</span>
+        <div class="svc-main">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h7"/><path d="M3 22h18"/><path d="M14 22a7 7 0 0 0 0-14"/><path d="M8.5 14a2 2 0 0 1-2-2V6.5h4V12a2 2 0 0 1-2 2Z"/><path d="m12 5.5-3.5-3-3 3"/></svg></span>
+          <div><h3>Laboratorio</h3><span class="svc-desc">Análisis de sangre, orina y materia fecal para llegar al diagnóstico correcto, rápido.</span></div>
+        </div>
+        <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no">06</span>
+        <div class="svc-main">
+          <span class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M6.5 12c1.4-3 2.7-3 4.5 0s3.1 3 4.5 0"/><path d="M9 21h6M12 17v4"/></svg></span>
+          <div><h3>Diagnóstico por imágenes</h3><span class="svc-desc">Ecografía y radiografía en el lugar para ver lo que no se ve a simple vista.</span></div>
+        </div>
+        <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- POR QUE -->
-<section class="block" id="porque">
+<!-- NOSOTROS -->
+<section class="block about" id="nosotros">
   <div class="wrap">
     <div class="split">
-      <div class="why-visual reveal"><svg class="big" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="9" r="1.9"/><circle cx="15.5" cy="9" r="1.9"/><circle cx="5" cy="13" r="1.6"/><circle cx="19" cy="13" r="1.6"/><path d="M12 13.2c-2.7 0-4.6 1.9-4.6 3.9 0 1.5 1.3 2.1 2.6 1.6 1.3-.5 2.7-.5 4 0 1.3.5 2.6-.1 2.6-1.6 0-2-1.9-3.9-4.6-3.9Z"/></svg></div>
+      <div class="about-photo reveal">
+        <div class="ph"><img src="img/foto/vet1.jpg" alt="Equipo de Veterinaria Echesortu atendiendo a un perro" loading="lazy"></div>
+        <div class="quote">“Se nota que lo hacen con amor.”<cite>— Reseña en Google</cite></div>
+      </div>
       <div class="reveal">
-        <span class="eyebrow">Por qué elegirnos</span>
-        <h2 style="font-size:clamp(2rem,4.5vw,2.8rem);margin:1rem 0">Tratamos a tu mascota como a la nuestra</h2>
-        <p style="color:var(--muted)">No somos una fábrica de turnos. Cada animal que entra recibe atención real, tiempo y cariño.</p>
+        <span class="idx" style="font-family:var(--display);color:var(--clay);font-weight:600">02 — Nosotros</span>
+        <h2 style="font-size:clamp(2rem,4.6vw,3rem);margin:.7rem 0 1rem">Tratamos a tu mascota como a la nuestra</h2>
+        <p style="color:var(--muted);font-size:1.05rem">No somos una fábrica de turnos. Cada animal que entra recibe atención real, tiempo y cariño. Por eso el barrio nos elige hace años.</p>
         <ul class="why-list">
-          <li><span class="chk">✓</span><div><strong>Atención sin apuro</strong><span class="txt">Turnos espaciados para revisar bien y responder todas tus dudas.</span></div></li>
-          <li><span class="chk">✓</span><div><strong>Turno por WhatsApp</strong><span class="txt">Sacás turno desde el celular en segundos, sin esperas telefónicas.</span></div></li>
-          <li><span class="chk">✓</span><div><strong>Diagnóstico en el lugar</strong><span class="txt">Laboratorio, ecografía y radiografía sin derivarte a otro lado.</span></div></li>
-          <li><span class="chk">✓</span><div><strong>El equipo del Dr. Damián</strong><span class="txt">Profesionales que los clientes recomiendan por su trato y dedicación.</span></div></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Atención sin apuro</strong><span class="txt">Turnos espaciados para revisar bien y responder todas tus dudas.</span></div></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Turno por WhatsApp</strong><span class="txt">Sacás turno desde el celular en segundos, sin esperas telefónicas.</span></div></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Diagnóstico en el lugar</strong><span class="txt">Laboratorio, ecografía y radiografía sin derivarte a otro lado.</span></div></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>El equipo del Dr. Damián</strong><span class="txt">Profesionales que los clientes recomiendan por su trato y dedicación.</span></div></li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
+<!-- BANDA emocional -->
+<section class="band">
+  <img src="img/foto/dog4.jpg" alt="Perro feliz corriendo">
+  <div class="band-in reveal">
+    <h2>Porque una cola que se mueve <em style="color:var(--clay-soft)">lo dice todo.</em></h2>
+    <p>Vení a conocernos. Tu mascota se va a sentir en casa, y vos también.</p>
+  </div>
+</section>
+
 <!-- PASOS -->
-<section class="block" style="background:var(--cream-2)" id="comollegar">
+<section class="block" id="turnos-info">
   <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Sacar turno es fácil</span>
-      <h2>Tres pasos y listo</h2>
+    <div class="sec-head reveal">
+      <div>
+        <span class="idx">03 — Cómo sacar turno</span>
+        <h2>Tres pasos y listo</h2>
+      </div>
+      <p>Sin llamados eternos ni salas de espera. Todo arranca con un mensaje.</p>
     </div>
     <div class="steps">
       <div class="step reveal"><h3>Escribinos</h3><p>Mandanos un mensaje por WhatsApp con el nombre de tu mascota y qué necesita.</p></div>
@@ -429,26 +555,32 @@
 </section>
 
 <!-- OPINIONES -->
-<section class="block" id="opiniones">
+<section class="block" id="opiniones" style="padding-top:0">
   <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Opiniones</span>
-      <h2>Familias de Rosario que ya confían en nosotros</h2>
+    <div class="sec-head reveal">
+      <div>
+        <span class="idx">04 — Opiniones</span>
+        <h2>Familias de Rosario que ya confían</h2>
+      </div>
+      <p>4.7★ en Google con más de 180 reseñas. Esto dicen quienes ya nos visitan.</p>
     </div>
     <div class="testi-grid">
       <div class="testi reveal">
+        <div class="mark">”</div>
         <div class="stars">★★★★★</div>
-        <blockquote>“Excelente la atención del Dr. Damián. Siempre atento y con mucha paciencia para explicar todo.”</blockquote>
+        <blockquote>Excelente la atención del Dr. Damián. Siempre atento y con mucha paciencia para explicar todo.</blockquote>
         <div class="who"><span class="av">G</span><div><strong>Cliente de Google</strong><small>Reseña verificada</small></div></div>
       </div>
       <div class="testi reveal">
+        <div class="mark">”</div>
         <div class="stars">★★★★★</div>
-        <blockquote>“Llevo a mis mascotas hace muchos años y siempre quedo conforme. Un equipo de confianza.”</blockquote>
+        <blockquote>Llevo a mis mascotas hace muchos años y siempre quedo conforme. Un equipo de confianza.</blockquote>
         <div class="who"><span class="av">G</span><div><strong>Cliente de Google</strong><small>Reseña verificada</small></div></div>
       </div>
       <div class="testi reveal">
+        <div class="mark">”</div>
         <div class="stars">★★★★★</div>
-        <blockquote>“Profesionales de verdad, se nota la pasión por los animales. Recomiendo la veterinaria sin dudar.”</blockquote>
+        <blockquote>Profesionales de verdad, se nota la pasión por los animales. Recomiendo sin dudar.</blockquote>
         <div class="who"><span class="av">G</span><div><strong>Cliente de Google</strong><small>Reseña verificada</small></div></div>
       </div>
     </div>
@@ -456,52 +588,56 @@
 </section>
 
 <!-- TIENDA -->
-<section class="block" style="background:var(--cream-2)" id="tienda">
+<section class="block shop" id="tienda">
   <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Farmacia y alimentos</span>
-      <h2>Nuestra tienda</h2>
-      <p>Además de la clínica somos farmacia veterinaria y casa de alimentos. Precios de referencia — confirmá stock y precio final al instante por WhatsApp.</p>
+    <div class="sec-head reveal">
+      <div>
+        <span class="idx">05 — Tienda</span>
+        <h2>Farmacia y alimentos, en el mismo lugar</h2>
+      </div>
+      <p>Somos también farmacia veterinaria y casa de alimentos. Precios de referencia — confirmá stock y precio final al instante por WhatsApp.</p>
     </div>
     <div class="filters reveal" id="filtros"></div>
     <div class="shop-grid" id="tiendaGrid"></div>
+    <p class="shop-note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> Los precios son de referencia y pueden variar. Escribinos por WhatsApp para confirmar stock y precio del día.</p>
   </div>
 </section>
 
 <!-- CONTACTO / TURNOS -->
-<section class="block" id="turnos">
+<section class="block contact-sec" id="turnos">
   <div class="wrap">
-    <div class="contact" id="contacto">
-      <div class="contact-grid">
-        <div class="reveal">
-          <span class="eyebrow" style="color:var(--terra-soft)">Pedí tu turno</span>
-          <h2>Reservá hoy mismo</h2>
-          <p class="sub">Completá el formulario o escribinos directo por WhatsApp. Te respondemos en el día.</p>
-          <div class="info-list">
-            <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Dirección</strong><span>3 de Febrero 3389, Rosario, Santa Fe</span></div></div>
-            <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><div><strong>Teléfono / WhatsApp</strong><span>+54 9 341 371-8992</span></div></div>
-            <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Horarios</strong><span>Lun a Vie 9:30–12:30 y 16:30–19:30 · Sáb 9:30–13 · Dom cerrado</span></div></div>
-            <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></span><div><strong>Instagram</strong><span>@veterinariaechesortu</span></div></div>
-          </div>
-          <iframe class="map" title="Mapa Veterinaria Echesortu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Veterinaria%20Echesortu%2C%203%20de%20Febrero%203389%2C%20Rosario&z=16&output=embed"></iframe>
+    <div class="contact-grid" id="contacto">
+      <div class="reveal">
+        <span class="eyebrow">06 — Pedí tu turno</span>
+        <h2>Reservá hoy mismo</h2>
+        <p class="sub">Completá el formulario o escribinos directo por WhatsApp. Te respondemos en el día.</p>
+        <div class="info-list">
+          <a class="it" href="https://maps.google.com/?q=Veterinaria+Echesortu+3+de+Febrero+3389+Rosario" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Dirección</strong><span>3 de Febrero 3389, Rosario, Santa Fe</span></div></a>
+          <a class="it" href="https://wa.me/5493413718992" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><div><strong>Teléfono / WhatsApp</strong><span>+54 9 341 371-8992</span></div></a>
+          <div class="it"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Horarios</strong><span>Lun a Vie 9:30–12:30 y 16:30–19:30 · Sáb 9:30–13 · Dom cerrado</span></div></div>
+          <a class="it" href="https://www.instagram.com/veterinariaechesortu/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></span><div><strong>Instagram</strong><span>@veterinariaechesortu</span></div></a>
         </div>
-        <form id="turnoForm" onsubmit="return enviarWhatsApp(event)">
-          <div><label>Tu nombre</label><input name="nombre" type="text" placeholder="Ej: Lucía Pérez" required></div>
-          <div><label>Nombre de tu mascota</label><input name="mascota" type="text" placeholder="Ej: Pelusa" required></div>
-          <div><label>Motivo</label>
-            <select name="motivo">
-              <option>Consulta clínica</option>
-              <option>Vacunación / desparasitación</option>
-              <option>Cirugía / castración</option>
-              <option>Odontología</option>
-              <option>Ecografía / radiografía</option>
-              <option>Laboratorio / estudios</option>
-            </select>
-          </div>
-          <div><label>Mensaje (opcional)</label><textarea name="msg" rows="2" placeholder="Contanos un poco más..."></textarea></div>
-          <button type="submit" class="btn btn-primary">Enviar por WhatsApp →</button>
-        </form>
+        <iframe class="map" title="Mapa Veterinaria Echesortu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Veterinaria%20Echesortu%2C%203%20de%20Febrero%203389%2C%20Rosario&z=16&output=embed"></iframe>
       </div>
+      <form id="turnoForm" class="reveal" onsubmit="return enviarWhatsApp(event)">
+        <div class="f-title">Sacá tu turno</div>
+        <div><label>Tu nombre</label><input name="nombre" type="text" placeholder="Ej: Lucía Pérez" required></div>
+        <div><label>Nombre de tu mascota</label><input name="mascota" type="text" placeholder="Ej: Pelusa" required></div>
+        <div><label>Motivo</label>
+          <select name="motivo">
+            <option>Consulta clínica</option>
+            <option>Vacunación / desparasitación</option>
+            <option>Cirugía / castración</option>
+            <option>Odontología</option>
+            <option>Ecografía / radiografía</option>
+            <option>Laboratorio / estudios</option>
+          </select>
+        </div>
+        <div><label>Mensaje (opcional)</label><textarea name="msg" rows="2" placeholder="Contanos un poco más..."></textarea></div>
+        <button type="submit" class="btn btn-primary">Enviar por WhatsApp
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M.5 23.5l1.6-6A11.5 11.5 0 1 1 12 23.5a11.4 11.4 0 0 1-5.6-1.5L.5 23.5Zm6.2-3.7.4.2a9.6 9.6 0 1 0-3.3-3.3l.2.4-1 3.6 3.7-.9Z"/></svg>
+        </button>
+      </form>
     </div>
   </div>
 </section>
@@ -509,9 +645,10 @@
 <!-- FOOTER -->
 <footer>
   <div class="wrap">
+    <div class="foot-top">Cuidamos a quien <em>más querés.</em></div>
     <div class="foot-grid">
       <div>
-        <a class="logo" href="#inicio" style="margin-bottom:1rem"><span class="paw"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="9" r="1.9"/><circle cx="15.5" cy="9" r="1.9"/><circle cx="5" cy="13" r="1.6"/><circle cx="19" cy="13" r="1.6"/><path d="M12 13.2c-2.7 0-4.6 1.9-4.6 3.9 0 1.5 1.3 2.1 2.6 1.6 1.3-.5 2.7-.5 4 0 1.3.5 2.6-.1 2.6-1.6 0-2-1.9-3.9-4.6-3.9Z"/></svg></span> Echesortu</a>
+        <a class="logo" href="#inicio" style="color:var(--bone);margin-bottom:1rem"><span class="paw" style="background:var(--ochre);color:var(--pine)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="9" r="1.9"/><circle cx="15.5" cy="9" r="1.9"/><circle cx="5" cy="13" r="1.6"/><circle cx="19" cy="13" r="1.6"/><path d="M12 13.2c-2.7 0-4.6 1.9-4.6 3.9 0 1.5 1.3 2.1 2.6 1.6 1.3-.5 2.7-.5 4 0 1.3.5 2.6-.1 2.6-1.6 0-2-1.9-3.9-4.6-3.9Z"/></svg></span><span style="color:var(--bone)">Echesortu</span></a>
         <p>Clínica veterinaria en barrio Echesortu, Rosario. Cuidamos a tu mascota como parte de la familia.</p>
       </div>
       <div>
@@ -523,10 +660,10 @@
       </div>
       <div>
         <h4>Clínica</h4>
-        <a href="#porque">Por qué nosotros</a>
+        <a href="#nosotros">Nosotros</a>
         <a href="#opiniones">Opiniones</a>
+        <a href="#tienda">Tienda</a>
         <a href="#turnos">Pedir turno</a>
-        <a href="#contacto">Contacto</a>
       </div>
       <div>
         <h4>Seguinos</h4>
@@ -543,7 +680,9 @@
 </footer>
 
 <!-- WhatsApp float -->
-<a class="wa-float" href="https://wa.me/5493413718992?text=Hola!%20Quiero%20pedir%20un%20turno%20en%20Veterinaria%20Echesortu" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<a class="wa-float" href="https://wa.me/5493413718992?text=Hola!%20Quiero%20pedir%20un%20turno%20en%20Veterinaria%20Echesortu" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.5 23.5l1.6-6A11.5 11.5 0 1 1 12 23.5a11.4 11.4 0 0 1-5.6-1.5L.5 23.5Zm6.2-3.7.4.2a9.6 9.6 0 1 0-3.3-3.3l.2.4-1 3.6 3.7-.9Z"/></svg>
+</a>
 
 <script>
   // sticky header shadow
@@ -557,7 +696,7 @@
 
   // reveal on scroll
   const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*80)+'ms';io.observe(el)});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*90)+'ms';io.observe(el)});
 
   // form -> WhatsApp
   function enviarWhatsApp(e){
@@ -570,7 +709,6 @@
 
   // ---- TIENDA ----
   const WA='5493413718992';
-  // íconos por categoría (SVG line)
   const ICON={
     alimentos:'<path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z"/><path d="M7 11a5 5 0 0 1 10 0"/><path d="M12 6V3.5"/>',
     humedos:'<rect x="6" y="3.5" width="12" height="17" rx="2.2"/><path d="M6 8h12M6 16h12"/>',
@@ -578,11 +716,6 @@
     farmacia:'<path d="m10.5 20.5 10-10a4.95 4.95 0 0 0-7-7l-10 10a4.95 4.95 0 0 0 7 7Z"/><path d="m8.5 8.5 7 7"/>',
     antiparasitos:'<path d="M12 3s6 6 6 10.5a6 6 0 0 1-12 0C6 9 12 3 12 3Z"/>',
     higiene:'<path d="M9.5 3h5l.5 2.5 1 1.8V19a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2V7.3l1-1.8L9.5 3Z"/><path d="M8 11h8"/>'
-  };
-  // colores de tile por categoría
-  const COL={
-    alimentos:['#3A5A45','#2E4636'], humedos:['#D9744A','#c9633c'], snacks:['#C98A3C','#b27328'],
-    farmacia:['#5C7A65','#46604f'], antiparasitos:['#6E8FA0','#516f80'], higiene:['#C58A8A','#b06f6f']
   };
   const LABEL={alimentos:'Alimentos',humedos:'Húmedos',snacks:'Snacks',farmacia:'Farmacia',antiparasitos:'Antiparásitos',higiene:'Higiene'};
 
@@ -634,21 +767,19 @@
   function renderTienda(filtro='todos'){
     const grid=document.getElementById('tiendaGrid');
     grid.innerHTML=PRODUCTOS
-      .map((p,i)=>({p,i}))
-      .filter(x=>filtro==='todos'||x.p.c===filtro)
-      .map(({p,i})=>`
+      .filter(p=>filtro==='todos'||p.c===filtro)
+      .map(p=>`
         <article class="prod" data-cat="${p.c}">
-          <div class="prod-img" style="--g1:${COL[p.c][0]};--g2:${COL[p.c][1]}">${svgWrap(ICON[p.c])}${p.img?`<img src="img/productos/${p.img}" alt="${p.n}" loading="lazy" onerror="this.remove()">`:''}</div>
+          <div class="prod-img">${svgWrap(ICON[p.c])}${p.img?`<img src="img/productos/${p.img}" alt="${p.n}" loading="lazy" onerror="this.remove()">`:''}</div>
           <div class="prod-body">
             <span class="prod-cat">${LABEL[p.c]}</span>
             <h3>${p.n}</h3>
-            <div class="prod-price">$${p.p}</div>
-            <button class="prod-btn" onclick="consultar('${p.n.replace(/'/g,"\\'")}')">${waSvg} Consultar por WhatsApp</button>
+            <div class="prod-price">$${p.p}<small>precio de referencia</small></div>
+            <button class="prod-btn" onclick="consultar('${p.n.replace(/'/g,"\\'")}')">${waSvg} Consultar</button>
           </div>
         </article>`).join('');
   }
 
-  // chips de filtro
   (function(){
     const cats=['todos',...Object.keys(LABEL)];
     const cont=document.getElementById('filtros');
