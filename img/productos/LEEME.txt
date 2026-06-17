@@ -1,0 +1,11 @@
+Carpeta de fotos de productos.
+
+Cómo agregar una foto a un producto:
+1. Guardá la foto acá dentro (formato .jpg o .webp, idealmente cuadrada, mínimo 600x600px).
+   Ejemplo: royal-canin-mini.jpg
+2. Abrí index.html, buscá el producto en la lista PRODUCTOS (dentro de <script>).
+3. Poné el nombre del archivo en el campo img. Ejemplo:
+      {n:'Royal Canin mini adulto 7.5 kg', c:'alimentos', p:'39.900', img:'royal-canin-mini.jpg'},
+4. Listo: la foto reemplaza el tile de color automáticamente.
+
+Si img queda vacío (img:''), se muestra el tile de color con ícono de la categoría.
